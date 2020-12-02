@@ -53,7 +53,96 @@ result는 게시물의 id
 }
 ```
 ## PUT /api/v1/posts/{id}
-## PUT /api/v1/posts/{id]liked
+id는 게시글의 id
+### 요청 Body
+```
+{
+    "content":"딸기 딸기 딸기22222",
+    "password":"1234"
+}
+```
+### 응답 Body
+```
+{
+    "message": "updated",
+    "result": ""
+}
+```
+## PUT /api/v1/posts/{id]/liked
+싫어요/좋아요 취소는 안만듬
+### 요청은 그냥 쏘면됨
+### 응답 Body
+```
+{
+    "message": "updated",
+    "result": ""
+}
+```
 ## GET /api/v1/posts/{id}
+### 요청은 그냥 쏘면됨
+### 응답 Body
+```
+{
+    "message": "Success",
+    "result": {
+        "id": 43,
+        "boardName": "딸기",
+        "title": "딸기는 겨울에",
+        "author": "딸기 빌런",
+        "content": "딸기 딸기 딸기22222",
+        "password": "1234",
+        "liked": 39,
+        "Comment": [
+            {
+                "Id": 1,
+                "postId": 43,
+                "author": "딸기 싫어",
+                "content": "딸기 뻐큐",
+                "password": "1234"
+            },
+            {
+                "Id": 2,
+                "postId": 43,
+                "author": "딸기 싫어",
+                "content": "딸기 뻐큐",
+                "password": "1234"
+            }
+        ]
+    }
+}
+```
 ## POST /api/v1/comment
+#### 요청 Body
+```
+{
+    "PostId":43, 
+    "Author":"딸기 싫어", 
+    "Content":"딸기 뻐큐", 
+    "Password": "1234"
+}
+```
+### 응답 Body
+```
+{
+    "message": "success",
+    "result": ""
+}
+```
+
 ## PUT /api/v1/comment
+id는 댓글 id
+### 요청 Body
+```
+{
+    "id":2, 
+    "content":"딸기 222뻐큐", 
+    "password": "1234"
+}
+```
+### 응답 Body
+```
+{
+    "message": "updated",
+    "result": ""
+}
+```
