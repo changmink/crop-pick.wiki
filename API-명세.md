@@ -162,6 +162,7 @@ id는 댓글 id
         }
     ]
 }
+```
 ## GET /api/v1/ranking
 ### 응답 바디
 ```
@@ -183,6 +184,3 @@ id는 댓글 id
     ]
 }
 ```
-```
-
-## GET /api/v1/ranking
