@@ -146,3 +146,43 @@ id는 댓글 id
     "result": ""
 }
 ```
+
+## GET /api/v1/search
+### 요청 쿼리
+- name : 작물이름(ex 사과)
+### 응답 바디(의미 없음 바뀔 예정)
+```
+{
+    "message": "Success",
+    "result": [
+        {
+            "name": "딸기",
+            "area": "경상남도 김해시",
+            "count": "3634"
+        }
+    ]
+}
+## GET /api/v1/ranking
+### 응답 바디
+```
+{
+    "message": "Success",
+    "result": [
+        {
+            "name": "사과",
+            "count": "13"
+        },
+        {
+            "name": "딸기",
+            "count": "3"
+        },
+        {
+            "name": "",
+            "count": "1"
+        }
+    ]
+}
+```
+```
+
+## GET /api/v1/ranking
