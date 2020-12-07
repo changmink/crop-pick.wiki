@@ -148,6 +148,17 @@ id는 댓글 id
     "result": ""
 }
 ```
+## POST /api/v1/images
+### 요청 Body
+- Content-Type: multipart/form-data; 
+- image : 파일
+### 응답 Body
+```
+{
+    "message": "Success",
+    "result": "https://crop-pick.s3-ap-northeast-2.amazonaws.com/파일.확장자"
+}
+```
 
 ## GET /api/v1/search
 ### 요청 쿼리
