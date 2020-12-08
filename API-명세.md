@@ -2,6 +2,63 @@
 - 상태코드는 성공이면 200 / 실패면 400으로 통일
 - 성공했을때만 "message"가 존재, 실패하면 "result"만 존재. 귀찮아서 에러코드 바이패스 함
 
+## GET /api/v1/boards/rank
+### 응답 Body
+```
+{
+    "message": "Success",
+    "result": [
+        {
+            "boardName": "딸기",
+            "score": 37
+        },
+        {
+            "boardName": "토마토",
+            "score": 2
+        },
+        {
+            "boardName": "감",
+            "score": 1
+        },
+        {
+            "boardName": "포도",
+            "score": 1
+        },
+        {
+            "boardName": "참다래",
+            "score": 1
+        },
+        {
+            "boardName": "사과",
+            "score": 1
+        },
+        {
+            "boardName": "쌀",
+            "score": 1
+        },
+        {
+            "boardName": "감귤",
+            "score": 1
+        },
+        {
+            "boardName": "복숭아",
+            "score": 1
+        },
+        {
+            "boardName": "감자",
+            "score": 1
+        },
+        {
+            "boardName": "마늘",
+            "score": 1
+        },
+        {
+            "boardName": "수박",
+            "score": 1
+        }
+    ]
+}
+```
 ## GET /api/v1/boards
 게시판(커뮤니티) 리스트 가져오기
 ### 응답 Body
